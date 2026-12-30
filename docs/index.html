@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Can Arda Eksioglu — game development, business software, IT and backend systems. Toronto, Canada.">
+<title>Can Arda Eksioglu | Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+<script src="assets/mesh-part-01.js" defer></script>
+<script src="assets/mesh-part-02.js" defer></script>
+<script src="assets/mesh-part-03.js" defer></script>
+<script src="assets/mesh-part-04.js" defer></script>
+<script src="assets/mesh-part-05.js" defer></script>
+<script src="assets/mesh-part-06.js" defer></script>
+<script src="assets/mesh-part-07.js" defer></script>
+<script src="assets/mesh-part-08.js" defer></script>
+<script src="assets/mesh-part-09.js" defer></script>
+<script src="assets/boss-model.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="nav container">
+    <a class="brand" href="#top" aria-label="Can Arda Eksioglu — home"><span class="brand-mark">ae<span>.</span></span><span>Can Arda Eksioglu</span></a>
+    <nav aria-label="Main navigation"><a href="#interests">Interests</a><a href="#projects">Projects</a><a href="#model">3D work</a></nav>
+    <a class="contact-nav" href="#contact">Contact</a>
+  </div>
+</header>
+<main id="main">
+  <section id="top" class="hero">
+    <div class="container hero-inner">
+      <p class="location"><span aria-hidden="true" class="location-pin">◎</span> Toronto, Canada</p>
+      <h1>Hi, this is <span>Arda.</span></h1>
+      <div class="hero-scene" id="hero-scene">
+        <img class="hero-character" src="assets/regent-face.png" alt="Side-angle close-up of the Ashen Regent’s armored face and crown, rendered from the EVOHE Blender model">
+        <div class="hero-asset-label"><span>Ashen Regent</span><small>EVOHE · Character model</small></div>
+      </div>
+      <div class="current-work"><span>Currently working on:</span><button type="button" class="current-button" data-project="evohe"><span class="current-dot" aria-hidden="true"></span>EVOHE game development</button></div>
+    </div>
+  </section>
+
+  <section id="interests" class="container interests">
+    <div class="section-heading"><h2>Interested in working in</h2></div>
+    <div class="topic-group"><h3>Game Development</h3><div class="topic-track" role="group" aria-label="Game Development">
+      <button class="topic-tile tile-unreal" type="button" data-category="game" data-topic="unreal" aria-pressed="false"><img class="tile-image" src="assets/evohe-coast-thumb.jpg" alt="" aria-hidden="true"><span class="tile-shade"></span><span class="tile-text"><strong>Unreal Engine</strong><small>EVOHE · Unreal Engine 5</small></span></button>
+      <button class="topic-tile tile-unity" type="button" data-category="game" data-topic="unity" aria-pressed="false"><span class="tile-graphic" aria-hidden="true">C#  /  GAMEPLAY</span><span class="tile-shade"></span><span class="tile-text"><strong>Unity</strong><small>Gameplay prototyping · interest</small></span></button>
+      <button class="topic-tile tile-blender" type="button" data-category="game" data-topic="blender" aria-pressed="false"><img class="tile-image" src="assets/regent-face.png" alt="" aria-hidden="true"><span class="tile-shade"></span><span class="tile-text"><strong>Blender</strong><small>Character & environment art</small></span></button>
+    </div></div>
+    <div class="topic-group"><h3>Company Software</h3><div class="topic-track" role="group" aria-label="Company Software">
+      <button class="topic-tile tile-mobile" type="button" data-category="software" data-topic="mobile" aria-pressed="false"><img class="tile-image app-logo-tile" src="assets/ah13-logo-small.png" alt="" aria-hidden="true"><span class="tile-shade"></span><span class="tile-text"><strong>Web & Mobile</strong><small>AH13 · cross-platform apps</small></span></button>
+      <button class="topic-tile tile-backend" type="button" data-category="software" data-topic="backend" aria-pressed="false"><span class="tile-graphic" aria-hidden="true">GET  /products</span><span class="tile-shade"></span><span class="tile-text"><strong>Backend & APIs</strong><small>Java · Spring Boot · databases</small></span></button>
+      <button class="topic-tile tile-automation" type="button" data-category="software" data-topic="automation" aria-pressed="false"><span class="tile-graphic" aria-hidden="true">INPUT  →  REVIEW</span><span class="tile-shade"></span><span class="tile-text"><strong>Business Automation</strong><small>Reporting · software workflows</small></span></button>
+      <button class="topic-tile tile-marketing" type="button" data-category="software" data-topic="marketing" aria-pressed="false"><span class="tile-graphic" aria-hidden="true">PLAN / SCHEDULE / PUBLISH</span><span class="tile-shade"></span><span class="tile-text"><strong>Marketing &amp; Social Media</strong><small>Content planning · social media automation</small></span></button>
+    </div></div>
+    <div class="topic-group"><h3>IT & Security</h3><div class="topic-track" role="group" aria-label="IT & Security">
+      <button class="topic-tile tile-systems" type="button" data-category="it" data-topic="systems" aria-pressed="false"><span class="tile-graphic" aria-hidden="true">IDENTITY  /  DEVICES</span><span class="tile-shade"></span><span class="tile-text"><strong>Systems Administration</strong><small>Microsoft 365 · Entra · Intune</small></span></button>
+      <button class="topic-tile tile-network" type="button" data-category="it" data-topic="network" aria-pressed="false"><span class="tile-graphic" aria-hidden="true">CLIENT  ↔  SERVER</span><span class="tile-shade"></span><span class="tile-text"><strong>Networking</strong><small>LAN · WebSockets · multiplayer</small></span></button>
+      <button class="topic-tile tile-security" type="button" data-category="it" data-topic="security" aria-pressed="false"><span class="tile-graphic" aria-hidden="true">ANALYZE  /  DETECT</span><span class="tile-shade"></span><span class="tile-text"><strong>Cybersecurity</strong><small>Malware analysis · Python</small></span></button>
+    </div></div>
+  </section>
+
+  <section id="projects" class="project-section"><div class="container">
+    <div class="section-heading project-heading">
+      <div><h2 id="projects-heading">Selected projects</h2></div>
+      <div class="carousel-controls" aria-label="Project navigation"><button type="button" id="prev-project" aria-label="Previous project">‹</button><button type="button" id="next-project" aria-label="Next project">›</button></div>
+    </div>
+    <div class="filter-strip" role="group" aria-label="Filter projects"><button class="filter active" type="button" data-filter="all" aria-pressed="true">All featured</button><button class="filter" type="button" data-filter="game" aria-pressed="false">Game development</button><button class="filter" type="button" data-filter="software" aria-pressed="false">Company software</button><button class="filter" type="button" data-filter="it" aria-pressed="false">IT &amp; Security</button></div>
+    <p id="topic-context" class="topic-context" aria-live="polite" hidden></p>
+    <div class="carousel" id="project-carousel" tabindex="0" aria-label="Swipe or scroll through project cards"></div>
+    <div class="carousel-footer"><div class="carousel-indicators" id="carousel-indicators" aria-label="Choose project"></div><p id="project-position" aria-live="polite"></p></div>
+    <aside class="github-strip" aria-label="GitHub profile and activity">
+      <div class="github-icon" aria-hidden="true"><img src="data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R2l0SHViPC90aXRsZT48cGF0aCBkPSJNMTIgLjI5N2MtNi42MyAwLTEyIDUuMzczLTEyIDEyIDAgNS4zMDMgMy40MzggOS44IDguMjA1IDExLjM4NS42LjExMy44Mi0uMjU4LjgyLS41NzcgMC0uMjg1LS4wMS0xLjA0LS4wMTUtMi4wNC0zLjMzOC43MjQtNC4wNDItMS42MS00LjA0Mi0xLjYxQzQuNDIyIDE4LjA3IDMuNjMzIDE3LjcgMy42MzMgMTcuN2MtMS4wODctLjc0NC4wODQtLjcyOS4wODQtLjcyOSAxLjIwNS4wODQgMS44MzggMS4yMzYgMS44MzggMS4yMzYgMS4wNyAxLjgzNSAyLjgwOSAxLjMwNSAzLjQ5NS45OTguMTA4LS43NzYuNDE3LTEuMzA1Ljc2LTEuNjA1LTIuNjY1LS4zLTUuNDY2LTEuMzMyLTUuNDY2LTUuOTMgMC0xLjMxLjQ2NS0yLjM4IDEuMjM1LTMuMjItLjEzNS0uMzAzLS41NC0xLjUyMy4xMDUtMy4xNzYgMCAwIDEuMDA1LS4zMjIgMy4zIDEuMjMuOTYtLjI2NyAxLjk4LS4zOTkgMy0uNDA1IDEuMDIuMDA2IDIuMDQuMTM4IDMgLjQwNSAyLjI4LTEuNTUyIDMuMjg1LTEuMjMgMy4yODUtMS4yMy42NDUgMS42NTMuMjQgMi44NzMuMTIgMy4xNzYuNzY1Ljg0IDEuMjMgMS45MSAxLjIzIDMuMjIgMCA0LjYxLTIuODA1IDUuNjI1LTUuNDc1IDUuOTIuNDIuMzYuODEgMS4wOTYuODEgMi4yMiAwIDEuNjA2LS4wMTUgMi44OTYtLjAxNSAzLjI4NiAwIC4zMTUuMjEuNjkuODI1LjU3QzIwLjU2NSAyMi4wOTIgMjQgMTcuNTkyIDI0IDEyLjI5N2MwLTYuNjI3LTUuMzczLTEyLTEyLTEyIi8+PC9zdmc+" alt=""></div>
+      <div class="github-info"><a href="https://github.com/ardaeksi" target="_blank" rel="noopener">@ardaeksi</a><span>21 public repositories · Activity snapshot, Dec 2026</span></div>
+      <div class="github-commit"><a href="https://github.com/ardaeksi/territories-game-api/commit/aca168bbe4d75c6413c064cf150cf8d697455a2a" target="_blank" rel="noopener">Game resource service tests</a><span>territories-game-api · Aug 2026</span></div>
+      <a class="outline-link" href="https://github.com/ardaeksi?tab=repositories" target="_blank" rel="noopener">Repositories</a>
+    </aside>
+  </div></section>
+
+  <section id="model" class="container model-section">
+    <div class="section-heading"><h2>Character development</h2></div>
+    <div class="model-panel">
+      <div class="model-info">
+        <span class="model-kicker">EVOHE</span>
+        <h3>Ashen Regent</h3>
+        <p>Original character sculpt and armor design. Explore the silhouette, crown, mantle and layered costume in a turnable version of the actual Blender model.</p>
+        <div class="tags"><span class="tech-tag" style="--tag:#b74900"><img src="data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+QmxlbmRlcjwvdGl0bGU+PHBhdGggZD0iTTEyLjUxIDEzLjIxNGMuMDQ2LS44LjQzOC0xLjUwNiAxLjAzLTIuMDA2YTMuNDI0IDMuNDI0IDAgMCAxIDIuMjEyLS43OWMuODUgMCAxLjYzMS4zIDIuMjExLjc5LjU5Mi41Ljk4MyAxLjIwNiAxLjAyOCAyLjAwNS4wNDUuODIzLS4yODUgMS41ODYtLjg2NSAyLjE1M2EzLjM4OSAzLjM4OSAwIDAgMS0yLjM3NC45MzggMy4zOTMgMy4zOTMgMCAwIDEtMi4zNzYtLjkzOGMtLjU4LS41NjctLjkxLTEuMzMtLjg2NS0yLjE1Mk03LjM1IDE0LjgzMWMuMDA2LjMxNC4xMDYuOTIyLjI1NiAxLjM5OGE3LjM3MiA3LjM3MiAwIDAgMCAxLjU5MyAyLjc1NyA4LjIyNyA4LjIyNyAwIDAgMCAyLjc4NyAyLjAwMSA4Ljk0NyA4Ljk0NyAwIDAgMCAzLjY2Ljc2IDguOTY0IDguOTY0IDAgMCAwIDMuNjU3LS43NzIgOC4yODUgOC4yODUgMCAwIDAgMi43ODUtMi4wMSA3LjQyOCA3LjQyOCAwIDAgMCAxLjU5Mi0yLjc2MiA2Ljk2NCA2Ljk2NCAwIDAgMCAuMjUtMy4wNzQgNy4xMjMgNy4xMjMgMCAwIDAtMS4wMTYtMi43NzkgNy43NjQgNy43NjQgMCAwIDAtMS44NTItMi4wNDNoLjAwMkwxMy41NjYgMi41NWwtLjAyLS4wMTVjLS40OTItLjM3OC0xLjMxOS0uMzc2LTEuODYuMDAyLS41NDcuMzgyLS42MDkgMS4wMTUtLjEyMyAxLjQxNWwtLjAwMS4wMDEgMy4xMjYgMi41NDMtOS41My4wMWgtLjAxM2MtLjc4OC4wMDEtMS41NDUuNTE4LTEuNjk1IDEuMTcyLS4xNTQuNjY1LjM4IDEuMjE3IDEuMiAxLjIyVjguOWw0LjgzLS4wMS04LjYyIDYuNjE3LS4wMzQuMDI1Yy0uODEzLjYyMi0xLjA3NSAxLjY1OC0uNTYzIDIuMzEzLjUyLjY2NyAxLjYyNS42NjggMi40NDcuMDA0TDcuNDE0IDE0cy0uMDY5LjUyLS4wNjMuODMxem0xMi4wOSAxLjc0MWMtLjk3Ljk4OC0yLjMyNiAxLjU0OC0zLjc5NSAxLjU1LTEuNDcuMDA0LTIuODI3LS41NTItMy43OTctMS41MzhhNC41MSA0LjUxIDAgMCAxLTEuMDM2LTEuNjIyIDQuMjgyIDQuMjgyIDAgMCAxIC4yODItMy41MTkgNC43MDIgNC43MDIgMCAwIDEgMS4xNTMtMS4zNzFjLjk0Mi0uNzY4IDIuMTQxLTEuMTgzIDMuMzk2LTEuMTg1IDEuMjU2LS4wMDIgMi40NTUuNDEgMy4zOTggMS4xNzUuNDguMzkxLjg3Ljg1NCAxLjE1MiAxLjM2N2E0LjI4IDQuMjggMCAwIDEgLjUyMiAxLjcwNiA0LjIzNiA0LjIzNiAwIDAgMS0uMjM5IDEuODExIDQuNTQgNC41NCAwIDAgMS0xLjAzNSAxLjYyNiIvPjwvc3ZnPg==" alt="">Blender</span><span class="tech-tag" style="--tag:#24262b"><img src="data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VW5yZWFsIEVuZ2luZTwvdGl0bGU+PHBhdGggZD0iTTEyIDBhMTIgMTIgMCAxMDEyIDEyQTEyIDEyIDAgMDAxMiAwem0wIDIzLjUyQTExLjUyIDExLjUyIDAgMTEyMy41MiAxMiAxMS41MiAxMS41MiAwIDAxMTIgMjMuNTJ6bTcuMTMtOS43OTFjLS4yMDYuOTk3LTEuMTI2IDMuNTU3LTQuMDYgNC45NDJsLTEuMTc5LTEuMzI1LTEuOTg4IDJhNy4zMzggNy4zMzggMCAwMS01LjgwNC0yLjk3OCAyLjg1OSAyLjg1OSAwIDAwLjY1LjEyM2MuMzI2LjAwNi42NzgtLjExNC42NzgtLjY2di01LjM5NGEuODkuODkgMCAwMC0xLjExNi0uODljLS45Mi4yMTItMS42NTYgMi41MDktMS42NTYgMi41MDlhNy4zMDQgNy4zMDQgMCAwMTIuNTI4LTUuNTk3IDcuNDA4IDcuNDA4IDAgMDEzLjczLTEuNzIxYy0xLjAwNi41NzMtMS41NyAxLjUwNy0xLjU3IDIuMjkgMCAxLjI2Mi43NiAxLjEwOS45ODQuOTIzdjcuMjhhMS4xNTcgMS4xNTcgMCAwMC4xNDguMjU2IDEuMDc1IDEuMDc1IDAgMDAuODguNDQ1Yy43NiAwIDEuNzQ3LS44NjggMS43NDctLjg2OFY5LjE3MmMwLS42LS40NTItMS4zMjQtLjkwNS0xLjU3MiAwIDAgLjgzOC0uMTQ5IDEuNDg0LjM0NmE1LjUzNyA1LjUzNyAwIDAxLjM4Ny0uNDI1YzEuNTA4LTEuNDggMi45MjktMS45MDIgNC4xMTItMi4xMTIgMCAwLTIuMTUxIDEuNjktMi4xNTEgMy45NiAwIDEuNjg3LjA0MyA1LjgwMS4wNDMgNS44MDEuNzk5Ljc3MSAxLjk4Ni0uMzQyIDMuMDU5LTEuNDQxWiIvPjwvc3ZnPg==" alt="">Unreal Engine</span><span>Character art</span></div>
+        <button class="button secondary" type="button" data-project="evohe">More about EVOHE</button>
+        <p class="model-note">Interactive preview uses simplified geometry and material colors.</p>
+      </div>
+      <div class="model-stage" id="model-stage">
+        <div class="model-ambient" aria-hidden="true"></div>
+        <canvas id="boss-canvas" tabindex="0" role="img" aria-label="Interactive Ashen Regent 3D model. Drag to rotate; arrow keys also rotate." hidden></canvas>
+        <div id="model-fallback" class="model-fallback"><img src="assets/regent-face.png" alt="Side-angle Ashen Regent portrait"><p id="model-fallback-text">Loading model…</p></div>
+        <div class="model-tools" id="model-tools" hidden>
+          <button type="button" id="face-view" aria-pressed="true">Face view</button><button type="button" id="full-view" aria-pressed="false">Full model</button>
+          <button type="button" id="rotate-left" aria-label="Rotate model left">−15°</button>
+          <label for="rotation" class="sr-only">Rotation angle</label><input type="range" id="rotation" min="0" max="359" step="1" value="55">
+          <button type="button" id="rotate-right" aria-label="Rotate model right">+15°</button>
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="reset-model" aria-label="Reset model view">Reset</button>
+        </div>
+        <p class="model-instruction" id="model-instruction">Drag to rotate · Select model to scroll-zoom</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container contact-inner">
+      <div><h2>Reach out to me!</h2></div>
+      <a class="email-link" href="mailto:canardaeksioglu@gmail.com"><span class="mail-icon" aria-hidden="true">✉</span><span><small>Email</small><strong>canardaeksioglu@gmail.com</strong></span></a>
+      <a class="github-contact" href="https://github.com/ardaeksi" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+<footer class="container footer"><span>Can Arda Eksioglu · Toronto, Canada</span><a href="#top">Back to top</a></footer>
+<dialog id="project-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-header"><span id="dialog-category"></span><button class="close-dialog" type="button" aria-label="Close project details">×</button></div>
+  <div class="dialog-body"><h2 id="dialog-title"></h2><p id="dialog-summary"></p><div id="dialog-media"></div><div id="dialog-details"></div><div class="tags" id="dialog-tags"></div><div class="dialog-links" id="dialog-links"></div></div>
+</dialog>
+<dialog id="image-dialog" aria-labelledby="image-dialog-title">
+  <div class="dialog-header"><h2 id="image-dialog-title">Project image</h2><button class="close-image" type="button" aria-label="Close image">×</button></div><img id="image-full" alt=""><p id="image-caption"></p>
+</dialog>
+</body></html>
