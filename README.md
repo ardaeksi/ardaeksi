@@ -47,7 +47,7 @@ Youth engagement app with deeds, leaderboard and tournament schedule screens. Ca
 </tr>
 <tr>
 <td valign="top">
-**Calendar & scheduling**
+<strong>Calendar &amp; scheduling</strong>
 </td>
 <td valign="top">
 
